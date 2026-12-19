@@ -43,6 +43,9 @@ PyPI.
 
 ### Changed
 
+- Notes and gallery cards no longer use a coloured stripe on one edge. Display and
+  inline formulas on the docs and reference pages are rendered, including
+  the permutation identity \(f(\mathbf{v}_\pi, \mathbf{w}_\pi) = f(\mathbf{v}, \mathbf{w})\).
 - The website homepage leads with "The average improved. Who didn't?"
   and three routes: the interactive demonstration, a real case, and your
   own CSV. The million-zone timing is below the headline.

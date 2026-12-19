@@ -851,14 +851,6 @@ kbd {
   margin: 8px 14px;
 }
 
-.gallery-card-research {
-  border-top: 4px solid var(--accent-metro);
-}
-
-.gallery-card-everyday {
-  border-top: 4px solid var(--accent-emerald);
-}
-
 .gallery-spec,
 .gallery-schema {
   font-family: var(--font-mono);
@@ -1408,12 +1400,12 @@ input[type="range"] {
   color: var(--accent-metro);
 }
 
-/* Callout Banners */
+/* Notes. Same surface as the rest of the page: no accent stripe. */
 .callout {
   margin: 24px 0;
   padding: 16px 20px;
   border-radius: 8px;
-  border-left: 4px solid;
+  border: 1px solid var(--border-rule);
   background-color: var(--bg-surface);
   font-size: 0.92rem;
   line-height: 1.6;
@@ -1422,45 +1414,7 @@ input[type="range"] {
 .callout-title {
   font-weight: 700;
   margin-bottom: 6px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.callout-note {
-  border-left-color: var(--accent-metro);
-  background-color: rgba(56, 189, 248, 0.08);
-}
-
-.callout-note .callout-title {
-  color: var(--accent-metro);
-}
-
-.callout-tip {
-  border-left-color: var(--accent-emerald);
-  background-color: rgba(52, 211, 153, 0.08);
-}
-
-.callout-tip .callout-title {
-  color: var(--accent-emerald);
-}
-
-.callout-warning {
-  border-left-color: var(--accent-amber);
-  background-color: rgba(251, 191, 36, 0.08);
-}
-
-.callout-warning .callout-title {
-  color: var(--accent-amber);
-}
-
-.callout-important {
-  border-left-color: var(--accent-crimson);
-  background-color: rgba(251, 113, 133, 0.08);
-}
-
-.callout-important .callout-title {
-  color: var(--accent-crimson);
+  color: var(--text-fg);
 }
 
 /* Parameter & API Tables */
@@ -1523,11 +1477,14 @@ input[type="range"] {
   background-color: var(--bg-code);
   border: 1px solid var(--border-rule);
   border-radius: 8px;
-  font-family: "Cambria Math", "Latin Modern Math", serif;
   font-size: 1.15rem;
-  color: #38bdf8;
+  color: var(--text-fg);
   text-align: center;
   overflow-x: auto;
+}
+
+.math-box .katex-display {
+  margin: 0;
 }
 
 /* Next / Prev Page Navigation Cards */
