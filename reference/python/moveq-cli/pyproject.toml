@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=84.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -37,12 +37,12 @@ classifiers = [
     "Topic :: Scientific/Engineering",
 ]
 dependencies = [
-    "moveq>=0.1.0",
+    "moveq>=0.2.0",
 ]
 
 [project.optional-dependencies]
 frames = ["moveq[frames]"]
-test = ["pytest>=7"]
+test = ["pytest>=9.1.1"]
 
 [project.scripts]
 moveq = "moveq_cli.main:main"
