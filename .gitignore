@@ -70,3 +70,7 @@ docs/superpowers/
 .grok/*
 !.grok/skills/
 !.grok/skills/**
+
+# Claude Code local context (not for git)
+CLAUDE.md
+AGENTS.md
